@@ -65,7 +65,6 @@ I'm passionate about **Software Engineering, iPaas Integration , Full Stack Deve
   <img src="https://skillicons.dev/icons?i=docker,kubernetes,terraform,ansible,jenkins,linux,bash,nginx" />
 </p>
 
-**Additional tools:** Git, GitHub, CI/CD, Infrastructure as Code (IaC).
 
 ### 🛠️ Development Tools & Platforms
 
