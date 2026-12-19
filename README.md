@@ -1,7 +1,7 @@
 
 <h1 align="center">Welcome to Nasreddine EL Azzouzi's GitHub Page 👋</h1>
 
-![Waving hand](https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif)
+<img width="800" height="600" alt="developer" src="https://github.com/user-attachments/assets/61c63f03-97ec-4de7-905c-fc6448133784" />
 
 ---
 
