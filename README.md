@@ -1,7 +1,9 @@
 
 <h1 align="center">Welcome to Nasreddine EL Azzouzi's GitHub Page 👋</h1>
 
-<img width="800" height="600" alt="developer" src="https://github.com/user-attachments/assets/61c63f03-97ec-4de7-905c-fc6448133784" />
+<div align="center">
+  <img width="400" height="250" alt="developer" src="https://github.com/user-attachments/assets/61c63f03-97ec-4de7-905c-fc6448133784" />
+</div>
 
 
 ---
