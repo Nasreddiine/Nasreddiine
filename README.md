@@ -12,7 +12,7 @@
 
 Hi! I'm **Nasreddine EL Azzouzi**, a Graduate Engineer from **INPT (National Institute of Posts and Telecommunications), Morocco**.
 
-I'm passionate about **Software Engineering, iPaas Integration , Full Stack Development, and Artificial Intelligence**. I enjoy designing and developing scalable applications, building REST APIs, integrating intelligent solutions, and exploring modern technologies.
+I'm passionate about **Software Engineering, iPaas Integration , Cloud & devOps , and Artificial Intelligence**. I enjoy designing and developing scalable applications, building REST APIs, integrating intelligent solutions, and exploring modern technologies.
 
 - 📫 **Email:** elazzouzinasr02@gmail.com
 - 🔗 **LinkedIn:** [Nasreddine EL Azzouzi](https://www.linkedin.com/in/nasreddine-el-azzouzi/)
